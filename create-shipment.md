@@ -456,7 +456,7 @@ taobao.omniorder.store.getconsignmailcode
 
 ### Request Example
 
-{
+`{
   "store_id": "1",
   "sender_contact": "13612345678",
   "channel": "TB",
@@ -490,4 +490,4 @@ taobao.omniorder.store.getconsignmailcode
     "receiver_name": "收件人",
     "street_name": "仓前街道"
   }
-}
+}`
