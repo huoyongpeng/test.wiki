@@ -19,16 +19,14 @@
             Number
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             1
         </td>
         <td></td>
-        <td>门店ID</td>
+        <td>The identifier of the store</td>
     </tr>
     <tr>
         <td>
@@ -38,16 +36,14 @@
             String
         </td>
         <td>
-            可选
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            13612345678
+            optional
         </td>
         <td></td>
-        <td>发件人联系电话，如空则表示使用门店信息中的电话号码</td>
+        <td>
+            +86 13612345678
+        </td>
+        <td></td>
+        <td>The phone number of consignor, in case you don't have that, use store's office phone number instead.</td>
     </tr>
     <tr>
         <td>
@@ -57,16 +53,14 @@
             String
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             TB
         </td>
         <td></td>
-        <td>淘宝(TB)、天猫(TM)、京东(JD)、当当(DD)、拍拍(PP)、易讯(YX)、ebay(EBAY)、QQ网购(QQ)      、亚马逊(AMAZON)、苏宁(SN)、国美(GM)、唯品会(WPH)、聚美(JM)、乐蜂(LF)、蘑菇街(MGJ)      、聚尚(JS)、拍鞋(PX)、银泰(YT)、1号店(YHD)、凡客(VANCL)、邮乐(YL)、优购(YG)、阿里      巴巴(1688)、其他(OTHERS)</td>
+        <td>The commodities channel, eg. TB(Taobao), TM(Tmall), EBAY(ebay), OTHERS, in your case, use "OTHERS"</td>
     </tr>
     <tr>
         <td>
@@ -76,19 +70,17 @@
             TradeOrderInfoDto[]
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
         </td>
         <td>
             <ul>
-                <li>最大列表长度：20</li>
+                <li>Max length: 20</li>
             </ul>
         </td>
-        <td>订单信息</td>
+        <td>The information of orders</td>
     </tr>
     <tr>
         <td>
@@ -99,16 +91,14 @@
             String
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             12345
         </td>
         <td></td>
-        <td>主订单ID</td>
+        <td>The identifier of the main order</td>
     </tr>
     <tr>
         <td>
@@ -119,19 +109,17 @@
             TradeOrderDetailDto[]
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
         </td>
         <td>
             <ul>
-                <li>最大列表长度：20</li>
+                <li>Max length: 20</li>
             </ul>
         </td>
-        <td>子订单信息</td>
+        <td>The information of the sub orders.</td>
     </tr>
     <tr>
         <td>
@@ -143,19 +131,17 @@
             TradeItemInfoDto[]
         </td>
         <td>
-            可选
+            optional for Tmall or Taobao, required for others.
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
         </td>
         <td>
             <ul>
-                <li>最大列表长度：20</li>
+                <li>Max length: 20</li>
             </ul>
         </td>
-        <td>商品信息，非淘及散件必填，淘系订单以订单为准</td>
+        <td>The information of the merchandise.</td>
     </tr>
     <tr>
         <td>
@@ -168,16 +154,14 @@
             Number
         </td>
         <td>
-            可选
+            optional
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             1000
         </td>
         <td></td>
-        <td>商品单价，单位为分</td>
+        <td>The unit price of the merchandise.(one-hundredth RMB)</td>
     </tr>
     <tr>
         <td>
@@ -190,16 +174,14 @@
             Number
         </td>
         <td>
-            可选
+            optional
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             1
         </td>
         <td></td>
-        <td>商品数量</td>
+        <td>The quantity of the merchandise.</td>
     </tr>
     <tr>
         <td>
@@ -212,16 +194,14 @@
             String
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             12345
         </td>
         <td></td>
-        <td>商品id</td>
+        <td>The identifier of the merchandise.</td>
     </tr>
     <tr>
         <td>
@@ -234,16 +214,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            商品名称
+            required
         </td>
         <td></td>
-        <td>商品名称</td>
+        <td>
+            Nike 750 Sneaker
+        </td>
+        <td></td>
+        <td>The name of the merchandise.</td>
     </tr>
     <tr>
         <td>
@@ -256,16 +234,14 @@
             Number
         </td>
         <td>
-            可选
+            optional
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             2
         </td>
         <td></td>
-        <td>体积，单位为升</td>
+        <td>The volume of the merchandise, unit of volume: liter</td>
     </tr>
     <tr>
         <td>
@@ -278,16 +254,14 @@
             Number
         </td>
         <td>
-            可选
+            optional
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             3
         </td>
         <td></td>
-        <td>重量，单位为克</td>
+        <td>The weight of the merchandise, unit of weight: gram.</td>
     </tr>
     <tr>
         <td>
@@ -299,16 +273,14 @@
             String
         </td>
         <td>
-            必须
+            required
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
             12345
         </td>
         <td></td>
-        <td>子订单ID，如果是单一订单，则主订单ID和子订单ID均填入同一值</td>
+        <td>The identifier of the sub order. Should the main order contains only on sub order, the identifier of the sub order is the same with main order.</td>
     </tr>
     <tr>
         <td>
@@ -318,15 +290,13 @@
             ReceiverDto
         </td>
         <td>
-            可选
+            optional
         </td>
-        <td>
-            是
-        </td>
+        <td></td>
         <td>
         </td>
         <td></td>
-        <td>收件人信息</td>
+        <td>The information of consignee</td>
     </tr>
     <tr>
         <td>
@@ -337,16 +307,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            文一西路969号8号楼小邮局
+            required
         </td>
         <td></td>
-        <td>收件人详细地址</td>
+        <td>
+            WENYI ROAD No. 969
+        </td>
+        <td></td>
+        <td>Detailed address of the consignee.</td>
     </tr>
     <tr>
         <td>
@@ -357,16 +325,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            杭州市
+            required
         </td>
         <td></td>
-        <td>城市</td>
+        <td>
+            Shanghai
+        </td>
+        <td></td>
+        <td>The city name of the consignee.</td>
     </tr>
     <tr>
         <td>
@@ -377,16 +343,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            余杭区
+            required
         </td>
         <td></td>
-        <td>区县</td>
+        <td>
+            YUHANG District
+        </td>
+        <td></td>
+        <td>The district name of the consignee.</td>
     </tr>
     <tr>
         <td>
@@ -397,16 +361,14 @@
             String
         </td>
         <td>
-            可选
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            13512345678
+            optional
         </td>
         <td></td>
-        <td>收件人手机号，该字段与收件人电话二者必填至少其一</td>
+        <td>
+            +86 18626899123
+        </td>
+        <td></td>
+        <td>The mobile phone number of the consignee. You need provide at least one of {mobile, phone}.</td>
     </tr>
     <tr>
         <td>
@@ -417,16 +379,14 @@
             String
         </td>
         <td>
-            可选
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            88888888
+            optional
         </td>
         <td></td>
-        <td>收件人电话</td>
+        <td>
+            +86 057185533455
+        </td>
+        <td></td>
+        <td>The phone number of the consignee.</td>
     </tr>
     <tr>
         <td>
@@ -437,16 +397,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            浙江省
+            required
         </td>
         <td></td>
-        <td>省</td>
+        <td>
+            ZHEJIANG Province
+        </td>
+        <td></td>
+        <td>The province name of the consignee.</td>
     </tr>
     <tr>
         <td>
@@ -457,16 +415,14 @@
             String
         </td>
         <td>
-            必须
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            收件人
+            required
         </td>
         <td></td>
-        <td>收件人姓名</td>
+        <td>
+            Jason Bourne
+        </td>
+        <td></td>
+        <td>The name of the consignee</td>
     </tr>
     <tr>
         <td>
@@ -477,16 +433,14 @@
             String
         </td>
         <td>
-            可选
-        </td>
-        <td>
-            是
-        </td>
-        <td>
-            仓前街道
+            optional
         </td>
         <td></td>
-        <td>街道</td>
+        <td>
+            CANGQIAN
+        </td>
+        <td></td>
+        <td>The street name of consignee(buyer)'s address</td>
     </tr>
     </tbody>
 </table>
