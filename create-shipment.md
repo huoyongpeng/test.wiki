@@ -492,3 +492,86 @@ taobao.omniorder.store.getconsignmailcode
    }
 }
 ```
+
+## Response
+<table class="table-bordered">
+    <thead>
+    <tr>
+        <th width="20%">Name</th>
+        <th width="15%">Data Type</th>
+        <th width="6%">Required</th>
+        <th width="12%">Example</th>
+        <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>result</td>
+        <td>Result</td>
+        <td>1</td>
+        <td>result</td>
+    </tr>
+    <tr>
+        <td><span style="color:#d0d0d0">└</span>
+            err_code</td>
+        <td>String</td>
+        <td>200</td>
+        <td>code</td>
+    </tr>
+    <tr>
+        <td><span style="color:#d0d0d0">└</span>
+            data</td>
+        <td>GetStoreConsignCodeResponse</td>
+        <td>1234</td>
+        <td>The information of the consignment.</td>
+    </tr>
+    <tr>
+        <td>&nbsp;&nbsp;
+            <span style="color:#d0d0d0">└</span>
+            mail_no</td>
+        <td>String</td>
+        <td>123456</td>
+        <td>面单号</td>
+    </tr>
+    <tr>
+        <td>&nbsp;&nbsp;
+            <span style="color:#d0d0d0">└</span>
+            package_id</td>
+        <td>String</td>
+        <td>234567</td>
+        <td>The identifier of the package.</td>
+    </tr>
+    <tr>
+        <td>&nbsp;&nbsp;
+            <span style="color:#d0d0d0">└</span>
+            print_data</td>
+        <td>String</td>
+        <td>{}</td>
+        <td>The information to print.</td>
+    </tr>
+    <tr>
+        <td><span style="color:#d0d0d0">└</span>
+            message</td>
+        <td>String</td>
+        <td></td>
+        <td>The description of the response.</td>
+    </tr>
+    </tbody>
+</table>
+
+### Response Example
+```javascript
+{
+    "omniorder_store_getconsignmailcode_response":{
+        "result":{
+            "err_code":"200",
+            "data":{
+                "mail_no":"123456",
+                "package_id":"234567",
+                "print_data":"{}"
+            },
+            "message":"null"
+        }
+    }
+}
+```
