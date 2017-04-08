@@ -8,7 +8,7 @@ Tells the carrier(Cainiao) come to the store and collect the packages for shipme
 
 ## Request Parameter
 
-## Response
+
 <table>
     <thead>
     <tr>
@@ -41,3 +41,14 @@ Tells the carrier(Cainiao) come to the store and collect the packages for shipme
     </tr>
     </tbody>
 </table>
+
+## Response
+
+```javascript
+{
+    "omniorder_store_sdtconsign_response":{
+        "err_code":"123",
+        "message":"something is wrong."
+    }
+}
+```
