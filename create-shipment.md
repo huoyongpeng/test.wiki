@@ -467,10 +467,10 @@ taobao.omniorder.store.getconsignmailcode
             {
                "items":[
                   {
-                     "amount":"1000",
-                     "count":"1",
+                     "amount":"100000",
+                     "count":"2",
                      "item_id":"12345",
-                     "name":"商品名称",
+                     "name":"Nike 750 Sneaker",
                      "volumn":"2",
                      "weight":"3"
                   }
@@ -481,14 +481,14 @@ taobao.omniorder.store.getconsignmailcode
       }
    ],
    "receiver":{
-      "address":"文一西路969号8号楼小邮局",
-      "city_name":"杭州市",
-      "district_name":"余杭区",
+      "address":"WENYI ROAD No. 969",
+      "city_name":"HANGZHOU",
+      "district_name":"YUHANG District",
       "mobile":"13512345678",
       "phone":"88888888",
-      "pro_name":"浙江省",
-      "receiver_name":"收件人",
-      "street_name":"仓前街道"
+      "pro_name":"ZHEJIANG Province",
+      "receiver_name":"Jason Bourne",
+      "street_name":"CANGQINAG Street"
    }
 }
 ```
