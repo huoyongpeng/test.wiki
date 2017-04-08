@@ -2,9 +2,11 @@
 
 taobao.omniorder.store.getconsignmailcode
 
+(This is actually a post api, don't know why it's named this way. )
+
 ## 
 
-<p>(This is actually a post api, don't know why it's named this way. )Create a shipment and returns the shipment label and manifest document. </p>
+<p>Create a shipment and returns the shipment label and manifest document. </p>
 
 ## Parameters
 <table>
