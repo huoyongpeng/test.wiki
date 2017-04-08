@@ -1,0 +1,446 @@
+<table>
+    <thead>
+    <tr>
+        <th width="15%">Name</th>
+        <th width="15%">Data Type</th>
+        <th width="6%">Required</th>
+        <th width="10%">Default Value</th>
+        <th width="10%">Example</th>
+        <th width="12%">Restriction</th>
+        <th width="12%">Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>
+            store_id
+        </td>
+        <td>
+            Number
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            1
+        </td>
+        <td></td>
+        <td>The identifier of the store</td>
+    </tr>
+    <tr>
+        <td>
+            sender_contact
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            +86 13612345678
+        </td>
+        <td></td>
+        <td>The phone number of consignor, in case you don't have that, use store's office phone number instead.</td>
+    </tr>
+    <tr>
+        <td>
+            channel
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            TB
+        </td>
+        <td></td>
+        <td>The commodities channel, eg. TB(Taobao), TM(Tmall), EBAY(ebay), OTHERS, in your case, use "OTHERS"</td>
+    </tr>
+    <tr>
+        <td>
+            trades
+        </td>
+        <td>
+            TradeOrderInfoDto[]
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+        </td>
+        <td>
+            <ul>
+                <li>Max length: 20</li>
+            </ul>
+        </td>
+        <td>The information of orders</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            main_order_id
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            12345
+        </td>
+        <td></td>
+        <td>The identifier of the main order</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            sub_orders
+        </td>
+        <td>
+            TradeOrderDetailDto[]
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+        </td>
+        <td>
+            <ul>
+                <li>Max length: 20</li>
+            </ul>
+        </td>
+        <td>The information of the sub orders.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            <span>└</span>
+            items
+        </td>
+        <td>
+            TradeItemInfoDto[]
+        </td>
+        <td>
+            optional for Tmall or Taobao, required for others.
+        </td>
+        <td></td>
+        <td>
+        </td>
+        <td>
+            <ul>
+                <li>Max length: 20</li>
+            </ul>
+        </td>
+        <td>The information of the merchandise.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            amount
+        </td>
+        <td>
+            Number
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            1000
+        </td>
+        <td></td>
+        <td>The unit price of the merchandise.(one-hundredth RMB)</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            count
+        </td>
+        <td>
+            Number
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            1
+        </td>
+        <td></td>
+        <td>The quantity of the merchandise.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            item_id
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            12345
+        </td>
+        <td></td>
+        <td>The identifier of the merchandise.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            Nike 750 Sneaker
+        </td>
+        <td></td>
+        <td>The name of the merchandise.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            volumn
+        </td>
+        <td>
+            Number
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            2
+        </td>
+        <td></td>
+        <td>The volume of the merchandise, unit of volume: liter</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            &nbsp;&nbsp;
+            <span>└</span>
+            weight
+        </td>
+        <td>
+            Number
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            3
+        </td>
+        <td></td>
+        <td>The weight of the merchandise, unit of weight: gram.</td>
+    </tr>
+    <tr>
+        <td>
+            &nbsp;&nbsp;
+            <span>└</span>
+            sub_order_id
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            12345
+        </td>
+        <td></td>
+        <td>The identifier of the sub order. Should the main order contains only on sub order, the identifier of the sub order is the same with main order.</td>
+    </tr>
+    <tr>
+        <td>
+            receiver
+        </td>
+        <td>
+            ReceiverDto
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+        </td>
+        <td></td>
+        <td>The information of consignee</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            address
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            WENYI ROAD No. 969
+        </td>
+        <td></td>
+        <td>Detailed address of the consignee.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            city_name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            Shanghai
+        </td>
+        <td></td>
+        <td>The city name of the consignee.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            district_name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            YUHANG District
+        </td>
+        <td></td>
+        <td>The district name of the consignee.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            mobile
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            +86 18626899123
+        </td>
+        <td></td>
+        <td>The mobile phone number of the consignee. You need provide at least one of {mobile, phone}.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            phone
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            +86 057185533455
+        </td>
+        <td></td>
+        <td>The phone number of the consignee.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            pro_name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            ZHEJIANG Province
+        </td>
+        <td></td>
+        <td>The province name of the consignee.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            receiver_name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            required
+        </td>
+        <td></td>
+        <td>
+            Jason Bourne
+        </td>
+        <td></td>
+        <td>The name of the consignee</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            street_name
+        </td>
+        <td>
+            String
+        </td>
+        <td>
+            optional
+        </td>
+        <td></td>
+        <td>
+            CANGQIAN
+        </td>
+        <td></td>
+        <td>The street name of consignee(buyer)'s address</td>
+    </tr>
+    </tbody>
+</table>
