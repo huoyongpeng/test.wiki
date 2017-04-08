@@ -1,13 +1,12 @@
-<table class="sui-table table-bordered">
+<table class="table-bordered">
    <thead>
       <tr>
          <th width="15%">Name</th>
-         <th width="15%">参数类型/SDK类型</th>
+         <th width="15%">Data Type</th>
          <th width="6%">Required</th>
-         <th width="6%">文档可见</th>
          <th width="10%">Default Value</th>
          <th width="10%">Exaple</th>
-         <th width="12%">更多限制</th>
+         <th width="12%">Restriction</th>
          <th>Description</th>
       </tr>
    </thead>
