@@ -1,3 +1,12 @@
+## Api Name (POST)
+
+taobao.omniorder.store.getconsignmailcode
+
+## 
+
+<p>Create a shipment and returns the shipment label and manifest document. </p>
+
+## Parameters
 <table>
     <thead>
     <tr>
