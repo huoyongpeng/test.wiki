@@ -1,575 +1,492 @@
 <table>
-   <thead>
-      <tr>
-         <th width="15%">Name</th>
-         <th width="15%">Data Type</th>
-         <th width="6%">Required</th>
-         <th width="10%">Default Value</th>
-         <th width="10%">Exaple</th>
-         <th width="12%">Restriction</th>
-         <th>Description</th>
-      </tr>
-   </thead>
-   <tbody>
-      <tr>
-         <td>
+    <thead>
+    <tr>
+        <th width="15%">Name</th>
+        <th width="15%">Data Type</th>
+        <th width="6%">Required</th>
+        <th width="10%">Default Value</th>
+        <th width="10%">Example</th>
+        <th width="12%">Restriction</th>
+        <th width="12%">Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <td>
             store_id
-         </td>
-         <td>
+        </td>
+        <td>
             Number
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             1
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>门店ID</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>门店ID</td>
+    </tr>
+    <tr>
+        <td>
             sender_contact
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             13612345678
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>发件人联系电话，如空则表示使用门店信息中的电话号码</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>发件人联系电话，如空则表示使用门店信息中的电话号码</td>
+    </tr>
+    <tr>
+        <td>
             channel
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             TB
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>淘宝(TB)、天猫(TM)、京东(JD)、当当(DD)、拍拍(PP)、易讯(YX)、ebay(EBAY)、QQ网购(QQ)      、亚马逊(AMAZON)、苏宁(SN)、国美(GM)、唯品会(WPH)、聚美(JM)、乐蜂(LF)、蘑菇街(MGJ)      、聚尚(JS)、拍鞋(PX)、银泰(YT)、1号店(YHD)、凡客(VANCL)、邮乐(YL)、优购(YG)、阿里      巴巴(1688)、其他(OTHERS)</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>淘宝(TB)、天猫(TM)、京东(JD)、当当(DD)、拍拍(PP)、易讯(YX)、ebay(EBAY)、QQ网购(QQ)      、亚马逊(AMAZON)、苏宁(SN)、国美(GM)、唯品会(WPH)、聚美(JM)、乐蜂(LF)、蘑菇街(MGJ)      、聚尚(JS)、拍鞋(PX)、银泰(YT)、1号店(YHD)、凡客(VANCL)、邮乐(YL)、优购(YG)、阿里      巴巴(1688)、其他(OTHERS)</td>
+    </tr>
+    <tr>
+        <td>
             trades
-         </td>
-         <td>
+        </td>
+        <td>
             TradeOrderInfoDto[]
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
-         </td>
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
+        </td>
+        <td>
             <ul>
-               <li>最大列表长度：20</li>
+                <li>最大列表长度：20</li>
             </ul>
-         </td>
-         <td>订单信息</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td>订单信息</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             main_order_id
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             12345
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>主订单ID</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>主订单ID</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             sub_orders
-         </td>
-         <td>
+        </td>
+        <td>
             TradeOrderDetailDto[]
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
-         </td>
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
+        </td>
+        <td>
             <ul>
-               <li>最大列表长度：20</li>
+                <li>最大列表长度：20</li>
             </ul>
-         </td>
-         <td>子订单信息</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td>子订单信息</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             <span>└</span>
             items
-         </td>
-         <td>
+        </td>
+        <td>
             TradeItemInfoDto[]
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
-         </td>
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
+        </td>
+        <td>
             <ul>
-               <li>最大列表长度：20</li>
+                <li>最大列表长度：20</li>
             </ul>
-         </td>
-         <td>商品信息，非淘及散件必填，淘系订单以订单为准</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td>商品信息，非淘及散件必填，淘系订单以订单为准</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             amount
-         </td>
-         <td>
+        </td>
+        <td>
             Number
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             1000
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>商品单价，单位为分</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>商品单价，单位为分</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             count
-         </td>
-         <td>
+        </td>
+        <td>
             Number
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             1
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>商品数量</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>商品数量</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             item_id
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             12345
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>商品id</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>商品id</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             商品名称
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>商品名称</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>商品名称</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             volumn
-         </td>
-         <td>
+        </td>
+        <td>
             Number
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             2
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>体积，单位为升</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>体积，单位为升</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
             <span>└</span>
             weight
-         </td>
-         <td>
+        </td>
+        <td>
             Number
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             3
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>重量，单位为克</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>重量，单位为克</td>
+    </tr>
+    <tr>
+        <td>
             &nbsp;&nbsp;
             <span>└</span>
             sub_order_id
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             12345
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>子订单ID，如果是单一订单，则主订单ID和子订单ID均填入同一值</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>子订单ID，如果是单一订单，则主订单ID和子订单ID均填入同一值</td>
+    </tr>
+    <tr>
+        <td>
             receiver
-         </td>
-         <td>
+        </td>
+        <td>
             ReceiverDto
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>收件人信息</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
+        </td>
+        <td></td>
+        <td>收件人信息</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             address
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             文一西路969号8号楼小邮局
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>收件人详细地址</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>收件人详细地址</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             city_name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             杭州市
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>城市</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>城市</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             district_name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             余杭区
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>区县</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>区县</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             mobile
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             13512345678
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>收件人手机号，该字段与收件人电话二者必填至少其一</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>收件人手机号，该字段与收件人电话二者必填至少其一</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             phone
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             88888888
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>收件人电话</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>收件人电话</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             pro_name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             浙江省
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>省</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>省</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             receiver_name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             必须
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             收件人
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>收件人姓名</td>
-      </tr>
-      <tr>
-         <td>
+        </td>
+        <td></td>
+        <td>收件人姓名</td>
+    </tr>
+    <tr>
+        <td>
             <span>└</span>
             street_name
-         </td>
-         <td>
+        </td>
+        <td>
             String
-         </td>
-         <td>
+        </td>
+        <td>
             可选
-         </td>
-         <td>
-            是		  	
-         </td>
-         
-         <td>
+        </td>
+        <td>
+            是
+        </td>
+        <td>
             仓前街道
-         </td>
-         <td>
-            <ul>
-            </ul>
-         </td>
-         <td>街道</td>
-      </tr>
-   </tbody>
+        </td>
+        <td></td>
+        <td>街道</td>
+    </tr>
+    </tbody>
 </table>
