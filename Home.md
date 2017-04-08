@@ -1,4 +1,4 @@
-<table class="table-bordered">
+<table>
    <thead>
       <tr>
          <th width="15%">Name</th>
@@ -24,7 +24,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             1
          </td>
@@ -47,7 +47,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             13612345678
          </td>
@@ -70,7 +70,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             TB
          </td>
@@ -93,7 +93,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
          </td>
          <td>
@@ -105,7 +105,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             main_order_id
          </td>
          <td>
@@ -117,7 +117,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             12345
          </td>
@@ -129,7 +129,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             sub_orders
          </td>
          <td>
@@ -141,7 +141,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
          </td>
          <td>
@@ -154,7 +154,7 @@
       <tr>
          <td>
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             items
          </td>
          <td>
@@ -166,7 +166,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
          </td>
          <td>
@@ -180,7 +180,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             amount
          </td>
          <td>
@@ -192,7 +192,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             1000
          </td>
@@ -206,7 +206,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             count
          </td>
          <td>
@@ -218,7 +218,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             1
          </td>
@@ -232,7 +232,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             item_id
          </td>
          <td>
@@ -244,7 +244,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             12345
          </td>
@@ -258,7 +258,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             name
          </td>
          <td>
@@ -270,7 +270,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             商品名称
          </td>
@@ -284,7 +284,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             volumn
          </td>
          <td>
@@ -296,7 +296,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             2
          </td>
@@ -310,7 +310,7 @@
          <td>
             &nbsp;&nbsp;
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             weight
          </td>
          <td>
@@ -322,7 +322,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             3
          </td>
@@ -335,7 +335,7 @@
       <tr>
          <td>
             &nbsp;&nbsp;
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             sub_order_id
          </td>
          <td>
@@ -347,7 +347,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             12345
          </td>
@@ -370,7 +370,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
          </td>
          <td>
@@ -381,7 +381,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             address
          </td>
          <td>
@@ -393,7 +393,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             文一西路969号8号楼小邮局
          </td>
@@ -405,7 +405,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             city_name
          </td>
          <td>
@@ -417,7 +417,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             杭州市
          </td>
@@ -429,7 +429,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             district_name
          </td>
          <td>
@@ -441,7 +441,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             余杭区
          </td>
@@ -453,7 +453,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             mobile
          </td>
          <td>
@@ -465,7 +465,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             13512345678
          </td>
@@ -477,7 +477,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             phone
          </td>
          <td>
@@ -489,7 +489,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             88888888
          </td>
@@ -501,7 +501,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             pro_name
          </td>
          <td>
@@ -513,7 +513,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             浙江省
          </td>
@@ -525,7 +525,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             receiver_name
          </td>
          <td>
@@ -537,7 +537,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             收件人
          </td>
@@ -549,7 +549,7 @@
       </tr>
       <tr>
          <td>
-            <span style="color:#d0d0d0">└</span>
+            <span>└</span>
             street_name
          </td>
          <td>
@@ -561,7 +561,7 @@
          <td>
             是		  	
          </td>
-         <td></td>
+         
          <td>
             仓前街道
          </td>
