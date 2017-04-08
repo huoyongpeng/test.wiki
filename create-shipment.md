@@ -457,37 +457,37 @@ taobao.omniorder.store.getconsignmailcode
 ### Request Example
 
 `{
-  "store_id": "1",
-  "sender_contact": "13612345678",
-  "channel": "TB",
-  "trades": [
-    {
-      "main_order_id": "12345",
-      "sub_orders": [
-        {
-          "items": [
+   "store_id":"1",
+   "sender_contact":"13612345678",
+   "channel":"TB",
+   "trades":[
+      {
+         "main_order_id":"12345",
+         "sub_orders":[
             {
-              "amount": "1000",
-              "count": "1",
-              "item_id": "12345",
-              "name": "商品名称",
-              "volumn": "2",
-              "weight": "3"
+               "items":[
+                  {
+                     "amount":"1000",
+                     "count":"1",
+                     "item_id":"12345",
+                     "name":"商品名称",
+                     "volumn":"2",
+                     "weight":"3"
+                  }
+               ],
+               "sub_order_id":"12345"
             }
-          ],
-          "sub_order_id": "12345"
-        }
-      ]
-    }
-  ],
-  "receiver": {
-    "address": "文一西路969号8号楼小邮局",
-    "city_name": "杭州市",
-    "district_name": "余杭区",
-    "mobile": "13512345678",
-    "phone": "88888888",
-    "pro_name": "浙江省",
-    "receiver_name": "收件人",
-    "street_name": "仓前街道"
-  }
+         ]
+      }
+   ],
+   "receiver":{
+      "address":"文一西路969号8号楼小邮局",
+      "city_name":"杭州市",
+      "district_name":"余杭区",
+      "mobile":"13512345678",
+      "phone":"88888888",
+      "pro_name":"浙江省",
+      "receiver_name":"收件人",
+      "street_name":"仓前街道"
+   }
 }`
