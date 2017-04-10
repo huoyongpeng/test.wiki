@@ -11,6 +11,7 @@ Get the status of the shipment. This returns a list of the shipment's statuses i
 http://open.taobao.com/docs/api.htm?apiId=22211
 
 ## Request Parameter
+
 <table>
     <thead>
     <tr>
@@ -82,6 +83,7 @@ http://open.taobao.com/docs/api.htm?apiId=22211
     </tr>
     </tbody>
 </table>
+
 ## Response
 
 <table>
@@ -169,3 +171,24 @@ http://open.taobao.com/docs/api.htm?apiId=22211
     </tr>
     </tbody>
     </table>
+
+### Response example
+
+```javascript
+{
+   "logistics_ordertrace_get_response":{
+      "trace_list":{
+         "transit_step_info":[
+            {
+               "status_time":"2013-01-01 00:00:00",
+               "status_desc":"Arrived at Hangzhou",
+               "action":"ARRIVE",
+               "node_description":"ARRIVE",
+               "time":"2013-09-09 21:21:12",
+               "desc":"The package arrived at Hangzhou at 2013-01-01 00:00:00"
+            }
+         ]
+      }
+   }
+}
+```
