@@ -115,15 +115,6 @@ http://open.taobao.com/docs/api.htm?apiId=22211
         <td>2017-03-01 01:00:00</td>
         <td>The time of the status changed.</td>
     </tr>
-<tr>
-        <td>
-            <span>└</span>
-            status_time
-        </td>
-        <td>String</td>
-        <td>2017-03-01 01:00:00</td>
-        <td>The time of the status changed.</td>
-    </tr>
     <tr>
         <td>
             <span>└</span>
