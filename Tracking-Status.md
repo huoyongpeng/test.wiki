@@ -19,7 +19,6 @@ http://open.taobao.com/docs/api.htm?apiId=22211
         <th width="6%">Required</th>
         <th width="10%">Default Value</th>
         <th width="10%">Example</th>
-        <th width="12%">Restriction</th>
         <th width="12%">Description</th>
     </tr>
     </thead>
