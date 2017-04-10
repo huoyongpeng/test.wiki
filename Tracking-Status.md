@@ -89,51 +89,83 @@ http://open.taobao.com/docs/api.htm?apiId=22211
     <tr>
         <th width="15%">Name</th>
         <th width="15%">Data Type</th>
-        <th width="6%">Required</th>
-        <th width="10%">Default Value</th>
         <th width="10%">Example</th>
-        <th width="12%">Restriction</th>
         <th width="12%">Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <td>
-            trades
+            trace_list
         </td>
         <td>
-            TradeOrderInfoDto[]
-        </td>
-        <td>
-            required
+            TransitStepInfo[]
         </td>
         <td></td>
-        <td>
-        </td>
-        <td>
-            <ul>
-                <li>Max length: 20</li>
-            </ul>
-        </td>
-        <td>The information of orders</td>
+        <td>The list of the status information</td>
     </tr>
     <tr>
         <td>
             <span>└</span>
-            main_order_id
+            status_time
         </td>
+        <td>String</td>
+        <td>2017-03-01 01:00:00</td>
+        <td>The time of the status changed.</td>
+    </tr>
+<tr>
         <td>
-            String
+            <span>└</span>
+            status_time
         </td>
+        <td>String</td>
+        <td>2017-03-01 01:00:00</td>
+        <td>The time of the status changed.</td>
+    </tr>
+    <tr>
         <td>
-            required
+            <span>└</span>
+            status_desc
         </td>
+        <td>String</td>
+        <td>Arrive Hangzhou.</td>
+        <td>The description of the status.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            action
+        </td>
+        <td>String</td>
+        <td>ARRIVE</td>
+        <td>The main action of this status.</td>
+    </tr>
+<tr>
+        <td>
+            <span>└</span>
+            node_description
+        </td>
+        <td>String</td>
+        <td>ARRIVE</td>
+        <td>The address of the transition place.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            time
+        </td>
+        <td>String</td>
+        <td>2017-03-01 05:00:00</td>
+        <td>The time of the status changed.</td>
+    </tr>
+    <tr>
+        <td>
+            <span>└</span>
+            desc
+        </td>
+        <td>String</td>
         <td></td>
-        <td>
-            12345
-        </td>
-        <td></td>
-        <td>The identifier of the main order</td>
+        <td>The description of this changed status.</td>
     </tr>
     </tbody>
     </table>
