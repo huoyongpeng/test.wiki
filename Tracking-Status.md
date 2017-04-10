@@ -40,7 +40,7 @@ http://open.taobao.com/docs/api.htm?apiId=22211
         <td>
         </td>
         <td>
-            The name of the company
+            The name of the delivery services company 
         </td>
     </tr>
     <tr>
