@@ -533,7 +533,7 @@ taobao.omniorder.store.getconsignmailcode
             mail_no</td>
         <td>String</td>
         <td>123456</td>
-        <td>面单号</td>
+        <td>Shipment label</td>
     </tr>
     <tr>
         <td>&nbsp;&nbsp;
