@@ -78,7 +78,7 @@ http://open.taobao.com/docs/api.htm?apiId=22211
         <td>
         </td>
         <td>
-            Need to cache the
+            Need to cache the result(?)
         </td>
     </tr>
     </tbody>
