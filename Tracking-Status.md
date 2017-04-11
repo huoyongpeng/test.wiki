@@ -73,12 +73,12 @@ http://open.taobao.com/docs/api.htm?apiId=22211
             required
         </td>
         <td>
-            false
+            true
         </td>
         <td>
         </td>
         <td>
-            Need to cache the result(?)
+            Deprecated, but still required.
         </td>
     </tr>
     </tbody>
