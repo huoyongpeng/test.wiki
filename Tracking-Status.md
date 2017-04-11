@@ -35,7 +35,7 @@ http://open.taobao.com/docs/api.htm?apiId=22211
             required
         </td>
         <td>
-            SF
+            FedEx
         </td>
         <td>
         </td>
